@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>DocuSnap AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Mobile optimization */
+      body {
+        overscroll-behavior-y: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "jspdf": "https://esm.sh/jspdf@^4.0.0",
+    "expo-file-system": "https://esm.sh/expo-file-system@^19.0.21",
+    "lucide-react-native": "https://esm.sh/lucide-react-native@^0.563.0",
+    "react-native": "https://esm.sh/react-native@^0.83.1",
+    "react-native-svg": "https://esm.sh/react-native-svg@^15.15.1",
+    "expo-sharing": "https://esm.sh/expo-sharing@^14.0.8",
+    "expo-print": "https://esm.sh/expo-print@^15.0.8",
+    "expo-camera": "https://esm.sh/expo-camera@^17.0.10",
+    "expo-image-picker": "https://esm.sh/expo-image-picker@^17.0.10",
+    "expo-image-manipulator": "https://esm.sh/expo-image-manipulator@^14.0.8"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50 text-gray-900 antialiased h-screen w-screen overflow-hidden">
+    <div id="root" class="h-full w-full flex flex-col"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

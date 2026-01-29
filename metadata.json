@@ -1,0 +1,7 @@
+{
+  "name": "DocuSnap AI",
+  "description": "A smart document scanner that converts camera images to PDF and allows sharing to multiple platforms. Features AI-powered document naming.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
